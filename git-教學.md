@@ -1,32 +1,3 @@
-# Git 使用心得
-這邊聚集了很多先烈自己去嘗試換得的經驗, 希望各位新手看看知道就好, 不要自己手癢又去幹一樣的事情
-
-* 何謂"Fork"
-![fork](http://zouber.founder.webfactional.com/fork.png)
-簡言之就是"複製這個repository, 然後基於這個副本新開一個repository, 這個新repository 的所有權屬於你"
-若repository 本身是隱私的, 那fork 出來的repository 還是隱私的(成員預設同本來的repository), 但你可以決定要新增或刪除任何人
-詳細說明請參考下列連結 http://stackoverflow.com/questions/6286571/git-fork-is-git-clone
-
-* 千萬不要block 建勳(lucemia)
-![block_user](http://zouber.founder.webfactional.com/block_user.png)
-由於建勳是 Tagtoo repository 的建立者, 經過一些先烈的測試, 如果block 他的話, 你會被踢出任何他開啟的repository, 也就是你將無法再參與Tagtoo 的開發...
-
-* 如何刪除一個 repository?
-如果你是專案的管理者, 那麼應該會看到"Settings" 這個選項, 點下去
-![Settings](http://zouber.founder.webfactional.com/Settings.png)
-
-接著捲到"Danger Zone" 這個區塊
-然後你會看到一個按鈕 "Delete this repository"
-![danger_zone](http://zouber.founder.webfactional.com/danger_zone.png)
-
-因為刪除就無法復原, 所以, 他會像發射核彈似的小心翼翼, 要求你輸入此專案的名稱以確認你要刪除
-![make sure](http://zouber.founder.webfactional.com/sure.png)
-
-直到你輸入正確的repository 名稱, 刪除按鈕才會 highlight 代表你才可以點
-![sure-1](http://zouber.founder.webfactional.com/sure-1.png)
-
-點下去後, 你的repository 就會被刪除
-
 # Git 
 ## 前言
 Git 是一套版本控制系統，相較於以往不同的是「分散式」的版本控制，可讓每台電腦都有自己的版本控制，不易出現檔案壞了要還原不能還原的困境，因為基本上所有電腦都有備份。簡而言之就像是玩遊戲會儲存很多的紀錄一樣，寫程式或要完成很大的專案以及協同合作等等都會需要記錄彼此檔案變動的狀況，依循檔案紀錄的狀況便開始有了版本一版本二版本三等各式版本，將這些版本記錄儲存便稱為版本控制系統，有需要時即可做還原的動作。
