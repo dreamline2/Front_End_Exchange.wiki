@@ -9,7 +9,7 @@ Google 輸入 keyword 就可以找到。
 ## 常用指令(陸續更新)
 git init：Comment line 下切到你的目錄底下初始化一個 Repository，它會自動幫你建立.git目錄去記錄，Commit也是記錄在這裡。
 
-git clone https://github.com/lucemia/Tagtoo.git ：從遠端複製一整包 Tagtoo 檔案下來。
+git clone：從遠端複製一整包遠端檔案下來。
  
 git pull：從 Remote 端拉下檔案，但會依照你最後一次 Commit 的狀態作 Merge ，如果檔案被刪除 Pull 也不會有那個檔案。
 
