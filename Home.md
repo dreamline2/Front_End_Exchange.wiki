@@ -7,6 +7,6 @@ Welcome to the FrontEnd wiki!
 
 # Wilson
 > Code list
-* [[刪除元素陣列]]
+* [[刪除陣列元素]]
 * [[九九乘法表_二維陣列]]
 * [[物件如何抓取key]]
