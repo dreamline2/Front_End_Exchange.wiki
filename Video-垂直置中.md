@@ -24,9 +24,9 @@ PATH : `wilson\demo\video_center`
 <body>
 	
 	<div id="wrapper">
-		<video id="key-render" loop autoplay controls>
-	  		<source src="http://media.blizzard.com/wow/warlords-of-draenor-6y1fz/video/key-render.webm" type="video/webm">
-		</video>
+	<video id="key-render" loop autoplay controls>
+	<source src="http://media.blizzard.com/wow/warlords-of-draenor-6y1fz/video/key-render.webm" type="video/webm">
+	</video>
 	</div>
 </body>
 ```
