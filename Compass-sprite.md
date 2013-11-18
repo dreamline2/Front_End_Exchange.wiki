@@ -7,3 +7,6 @@ http://ithelp.ithome.com.tw/question/10137007?tag=ithome.nq
 
 PS 想要更改目錄結構時，會需要重新編譯config.rb這個檔案，要如何重新編譯
 點選fire.app的Clean&Compile 
+
+relative_assets = "true"
+相對於images的路徑，如果沒有設定這個，預設的路徑是images_dir = "imgs"的路徑
