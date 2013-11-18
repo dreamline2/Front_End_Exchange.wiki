@@ -10,3 +10,5 @@ PS 想要更改目錄結構時，會需要重新編譯config.rb這個檔案，�
 
 relative_assets = "true"
 相對於images的路徑，如果沒有設定這個，預設的路徑是images_dir = "imgs"的路徑
+
+背景要自己設大小
