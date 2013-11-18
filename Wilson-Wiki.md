@@ -21,3 +21,6 @@
 
 > #Demo
 * [[video 垂直置中]]
+
+> #Fire.app
+* [[Compass sprite]]
