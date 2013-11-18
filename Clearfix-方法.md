@@ -5,8 +5,5 @@
   display:block; 
   clear:both; 
 }
-.clearfix{ 
-  zoom:1 
-}
 ```
 IE6 也可正常運作
