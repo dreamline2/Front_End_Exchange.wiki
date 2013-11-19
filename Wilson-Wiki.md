@@ -21,6 +21,7 @@
 
 > #Demo
 * [[video 垂直置中]]
+* [[jquery select & checkbox $ radio]]
 
 > #Fire.app
 * [[Compass sprite]]
