@@ -124,3 +124,8 @@ http://www.ruanyifeng.com/blog/2012/11/compass.html
 or
 
 http://codepen.io/brain00021/pen/AgnqI
+
+
+<h1>clearfix可以直接寫</h1>
+
+@include pie-clearfix;
