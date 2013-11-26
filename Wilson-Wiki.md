@@ -1,3 +1,5 @@
+如有任何更改請上註解做解釋!!
+以免原作者有疑問，謝謝配合。
 #Javascript
 ###Number
 * [[亂數]]
@@ -16,15 +18,19 @@
 * [[建立函式]]
 
 #Closure
+>
 * [[例子1]]
 
 #Fire.app
+>
 * [[Compass sprite]]
 
-#file
+#File
+>
 * [[file]]
 
 #Demo 
+>
 * [[video 垂直置中]]
 * [[jquery select & checkbox $ radio]]
 * [[Mouse event]]
