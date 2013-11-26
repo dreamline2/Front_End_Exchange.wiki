@@ -1,30 +1,31 @@
-# Wilson
-> 
+
+
+
 ###Number
 * [[亂數]]
-> 
+
 ###String
 * [[字串處理]]
-> 
+
 ###Array
 * [[刪除陣列元素]]
 * [[九九乘法表_二維陣列]]
->
+
 ###Object
 * [[物件如何抓取key]]
->
+
 ###Function
 * [[建立函式]]
 
-> #Closure
+#Closure
 * [[例子1]]
 
-> #Demo
+#Demo
 * [[video 垂直置中]]
 * [[jquery select & checkbox $ radio]]
 
-> #Fire.app
+#Fire.app
 * [[Compass sprite]]
 
-> #file
+#file
 * [[file]]
