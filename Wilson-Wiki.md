@@ -17,8 +17,7 @@
 ###Function
 * [[建立函式]]
 
-#Closure
->
+###Closure
 * [[例子1]]
 
 #Fire.app
@@ -27,7 +26,7 @@
 
 #File
 >
-* [[file]]
+* [[表單取得輸入資料的方法]]
 
 #Knowhow 
 >
