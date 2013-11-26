@@ -1,7 +1,7 @@
 **scss**
 ```
 /*使用前先import這個檔案*/
-@import "compass";
+@import "compass/reset";
 
 /*全部圓角*/
 #border-radius {
