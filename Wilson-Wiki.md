@@ -1,5 +1,4 @@
 
-
 ###Number
 * [[亂數]]
 
@@ -22,7 +21,7 @@
 #Demo
 * [[video 垂直置中]]
 * [[jquery select & checkbox $ radio]]
-* [[mouseover vs mouseenter]]
+* [[Mouse event]]
 
 #Fire.app
 * [[Compass sprite]]
