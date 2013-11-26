@@ -29,9 +29,12 @@
 >
 * [[file]]
 
+#Knowhow 
+>
+* [[jquery select & checkbox $ radio]]
+* [[Mouse event]]
+
 #Demo 
 >
 * [[video 垂直置中]]
-* [[jquery select & checkbox $ radio]]
-* [[Mouse event]]
 * [[數字每三位數要加逗號，小數點之後不加]]
