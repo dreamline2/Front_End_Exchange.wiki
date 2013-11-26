@@ -1,4 +1,4 @@
-
+#Javascript
 ###Number
 * [[亂數]]
 
@@ -18,13 +18,14 @@
 #Closure
 * [[例子1]]
 
-#Demo
-* [[video 垂直置中]]
-* [[jquery select & checkbox $ radio]]
-* [[Mouse event]]
-
 #Fire.app
 * [[Compass sprite]]
 
 #file
 * [[file]]
+
+#Demo 
+* [[video 垂直置中]]
+* [[jquery select & checkbox $ radio]]
+* [[Mouse event]]
+* [[數字每三位數要加逗號，小數點之後不加]]
