@@ -76,10 +76,15 @@ cd - :回上次工作目錄
 ---
 
 一次完整的開發流程
+
 1.git pull 拉下遠端最新的檔案
+
 2.最新的版本，新增修改自己的檔案
+
 3.git add . 讓檔案被git準備好
+
 4.git commit -m “message” 提交你這次修改的東西給local git
+
 5.git push 推上遠端此次commit的檔案
 
 http://gogojimmy.net/2012/01/17/how-to-use-git-1-git-basic/
