@@ -8,5 +8,5 @@
 * [[疑難雜症]]
 * [[案例研討]]
 * [[Wilson Wiki]]
-* [[Terry Wiki]]
+* [[Terry Wiki]] ( Terry Update: 12/1 )
 * [[Shizu Wiki]]
