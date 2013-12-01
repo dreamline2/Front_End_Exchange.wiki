@@ -30,7 +30,7 @@
                         } 
                      }, val;
     for( val in obj ){
-        //若沒加入此條件, 則會取出一些奇奇怪怪的東西, 而這些奇奇怪怪的東西並不是我想要的
+        //若沒加入此條件, 就會取出一些 "奇奇怪怪的東西", 而這些 "奇奇怪怪的東西" 並不是我想要的
         if( typeof obj[val] !== 'function' && obj.hasOwnProperty(val) ){
             console.log(val + ':' + obj[val]);
         }
