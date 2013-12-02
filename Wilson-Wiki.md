@@ -32,6 +32,7 @@
 >
 * [[jquery select & checkbox $ radio]]
 * [[Mouse event]]
+* [[文字與段落置中]]
 
 #Demo 
 >
