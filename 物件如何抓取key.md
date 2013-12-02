@@ -1,8 +1,15 @@
 PATH : `wilson\basic_knowledge\object_key_value.html`
 ```
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>取得物件Key&value pairs</title>
+</head>
+<body>
 <script>
-    //for 抓key 作法
-    var object = {'a':1,'b':2},
+	//for 抓key 作法
+   	var object = {'a':1,'b':2},
       keys = Object.keys(object);
 
     for(var i = 0;i<keys.length;i++){
@@ -16,6 +23,8 @@ PATH : `wilson\basic_knowledge\object_key_value.html`
         console.log('object['+ i +'] = ' + object[i]);
     }
 </script>
+</body>
+</html>
 ```
 
 **讚耶!! 感謝分享方法~ (Terry 留言)**
