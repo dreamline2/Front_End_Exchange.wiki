@@ -5,7 +5,7 @@
 
 ### Child: >
 
-**nav>ul>li**
+* **nav>ul>li**
 
 `<nav>
     <ul>
@@ -16,8 +16,16 @@
 
 ### Sibling: +
 
-**div+p+bq**
+* **div+p+bq**
 
-* `<div></div>`
+`<div></div>`
 `<p></p>`
 `<blockquote></blockquote>`
+
+### Climb-up: ^
+* **div+div>p>span+em^bq**
+> <div></div>
+> <div>
+>     <p><span></span><em></em></p>
+>     <blockquote></blockquote>
+> </div>
