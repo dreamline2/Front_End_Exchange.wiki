@@ -5,7 +5,9 @@
 
 ### Child: >
 
-><nav>
+nav>ul>li
+
+<nav>
     <ul>
         <li></li>
     </ul>
