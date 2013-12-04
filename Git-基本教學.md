@@ -18,6 +18,10 @@ git status：看目前 Local repository 的狀態，哪些是修改過的，哪�
 
 git checkout：換到別的分支。
 
+git checkout _file_：針對你要checkout _file_ 回到上一次commit的狀態，單一檔案。
+
+git checkout -f：清除所有修改過的檔案回到上次commit狀態。
+
 git add -i：互動模式有一些功能，最常用的是 update 跟 untrack ，將檔案 stage 跟 track 。
 
 git log：似乎可以看到過去的 Commit 狀況，使用方式還在調查。(註解1)
