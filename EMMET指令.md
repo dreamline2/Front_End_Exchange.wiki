@@ -133,8 +133,10 @@ Alias of !!!xt+doc4[xmlns=http://www.w3.org/1999/xhtml xml:lang=${lang}]
 
 
 # CSS主要EMMET
-*
+* **基本大多數我會用到的**
 ```
+
+###position
 pos:s
 position:static;
 pos:a
@@ -143,8 +145,18 @@ pos:r
 position:relative;
 pos:f
 position:fixed;
-```
 
+
+###width,height
+w
+width:;
+w:a
+width:auto;
+h
+height:;
+h:a
+height:auto;
+```
 
 
 
