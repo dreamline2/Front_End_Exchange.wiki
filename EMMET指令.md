@@ -134,9 +134,10 @@ Alias of !!!xt+doc4[xmlns=http://www.w3.org/1999/xhtml xml:lang=${lang}]
 
 # CSS主要EMMET
 * **基本大多數我會用到的**
-```
+
 
 ###position
+```
 pos:s
 position:static;
 pos:a
@@ -145,9 +146,10 @@ pos:r
 position:relative;
 pos:f
 position:fixed;
-
+```
 
 ###width,height
+```
 w
 width:;
 w:a
@@ -156,7 +158,52 @@ h
 height:;
 h:a
 height:auto;
+maw
+max-width:;
+maw:n
+max-width:none;
+mah
+max-height:;
+mah:n
+max-height:none;
+miw
+min-width:;
+mih
+min-height:;
 ```
-
+***margin padding
+```
+Margin & Padding
+m
+margin:;
+m:a
+margin:auto;
+mt
+margin-top:;
+mt:a
+margin-top:auto;
+mr
+margin-right:;
+mr:a
+margin-right:auto;
+mb
+margin-bottom:;
+mb:a
+margin-bottom:auto;
+ml
+margin-left:;
+ml:a
+margin-left:auto;
+p
+padding:;
+pt
+padding-top:;
+pr
+padding-right:;
+pb
+padding-bottom:;
+pl
+padding-left:;
+```
 
 
