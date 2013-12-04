@@ -19,5 +19,5 @@
 **div+p+bq**
 
 * `<div></div>`
-<p></p>
-<blockquote></blockquote>
+`<p></p>`
+`<blockquote></blockquote>`
