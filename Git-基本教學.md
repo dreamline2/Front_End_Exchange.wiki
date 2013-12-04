@@ -88,3 +88,7 @@ cd - :回上次工作目錄
 5.git push 推上遠端此次commit的檔案
 
 http://gogojimmy.net/2012/01/17/how-to-use-git-1-git-basic/
+
+參考資料
+---
+* http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_tw/index.html
