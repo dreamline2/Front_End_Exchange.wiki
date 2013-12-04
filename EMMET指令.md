@@ -1,3 +1,4 @@
+http://docs.emmet.io/cheat-sheet/ 參考網站
 因為時常忘記 來做這邊做個紀錄 
 20131204
 
@@ -27,6 +28,27 @@
 
 ` <div></div>`
 ` <div>
-     `<p><span></span><em></em></p>`
-     `<blockquote></blockquote>`
+     <p><span></span><em></em></p>
+     <blockquote></blockquote>
  </div> `
+
+
+* **div+div>pspan+em^^bq**
+`<div></div>`
+`<div>
+    <p><span></span><em></em></p>
+</div>`
+`<blockquote></blockquote>`
+
+###Multiplication: * //乘法 
+* **ul>li*5**
+<ul>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+</ul>
+***
+
+
