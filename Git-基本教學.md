@@ -93,6 +93,17 @@ cd - :回上次工作目錄
 
 http://gogojimmy.net/2012/01/17/how-to-use-git-1-git-basic/
 
+Git knowhow
+---
+如果有開branch並切換到此branch就會岔開與主幹分離
+所以這時下pull會只拉此remote branch下來
+也就是說pull是平行化的拉自己遠端的東西下來
+如果要在別的branch要拉master的資料下來就
+需要使用git pull origin master(git pull <remote> <branch>)
+所以當有專案有維護git submodule時
+切換branch都需要git submodule update 
+一旦submodule有更動每個都要手動在拉一次
+
 參考資料
 ---
 * http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_tw/index.html
