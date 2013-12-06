@@ -23,6 +23,9 @@
 ###循環執行function()
 * [[setInterval()]]
 
+###new Date()
+* [[世界標準時間UTC]]
+
 #Fire.app
 >
 * [[Compass sprite]]
