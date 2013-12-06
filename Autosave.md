@@ -24,4 +24,4 @@ Step4.ctrl+c可結束Autosave server。
 * [官方連結_github](https://github.com/NV/chrome-devtools-autosave-server/blob/master/README.mdown)
 * [泰瑞安裝參考](http://webdesign.tutsplus.com/tutorials/applications/quick-tip-on-the-fly-editing-with-devtools-autosave/)
 * [sudo 管理權限指令](http://note.drx.tw/2008/01/linuxsudo.html)
-* [curl linux 爬網頁指令](http://blog.masterstudio101.com/2013/05/12/cURL%20%E6%8C%87%E4%BB%A4%E6%95%99%E5%AD%B8%20(cURL%20command%20how-to))
+* [curl linux 爬網頁指令]( http://blog.masterstudio101.com/2013/05/12/cURL%20%E6%8C%87%E4%BB%A4%E6%95%99%E5%AD%B8%20(cURL%20command%20how-to) )
