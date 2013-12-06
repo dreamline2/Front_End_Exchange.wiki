@@ -6,7 +6,7 @@
 
 2.安裝node.js裡面有npm，可執行npm install -g autosave進行安裝，如果有error要加個sudo打開權限。
 
-3.使用上打開server(terminal輸入autosave即可)，之後直接在網頁上修改外連檔server會直接去偵測local端的file路徑，遠端的應該沒辦法我猜的xd
+3.使用上打開node.js server(打開terminal or cmd 輸入autosave即可)，之後直接在網頁上修改外連檔server會直接去偵測local端的file路徑，遠端的應該沒辦法我猜的xd。
 
 #優缺點
 ###優點
