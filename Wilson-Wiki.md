@@ -20,6 +20,9 @@
 ###Closure
 * [[例子1]]
 
+###循環執行function()
+* [[setInterval()]]
+
 #Fire.app
 >
 * [[Compass sprite]]
