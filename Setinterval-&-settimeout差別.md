@@ -1,0 +1,1 @@
+http://yiyingloveart.blogspot.tw/2013/04/settimeout-setinterval.html
