@@ -9,9 +9,9 @@
 3.使用上打開node.js server(打開terminal or cmd 輸入autosave即可)，之後直接在網頁上修改外連檔server會直接去偵測local端的file路徑，遠端的應該沒辦法我猜的xd。
 
 #優缺點
-###優點
+###Strengths
 1.如果是已純css和js做開發可以節省開發時間
-###缺點
+###Weaknesses
 1.目前開發方式不是直接用純css和js，而是有經過編譯器轉成css和js，開發上有不便，實用性還得再擴增。
 
 #參考資料
