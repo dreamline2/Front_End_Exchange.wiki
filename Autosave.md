@@ -6,7 +6,7 @@ Step1.安裝google extension。
 
 ![2013-12-06 11 10 50](https://f.cloud.github.com/assets/4657845/1689578/2846ca80-5e26-11e3-8515-a0ca191a83f1.png)
 
-Step2.安裝node.js裡面有[npm]()，可執行"npm install -g autosave"進行安裝，如果有error要加個sudo打開權限。
+Step2.安裝node.js裡面有[npm](https://github.com/dreamline2/Front_End_Exchange/wiki/npm)，可執行"npm install -g autosave"進行安裝，如果有error要加個sudo打開權限。
 * [node.js安裝連結](http://nodejs.org/download/)
 ![2013-12-06 11 37 07](https://f.cloud.github.com/assets/4657845/1689620/c10bbeb4-5e27-11e3-9ff8-8e8b0c23b723.png)
 
