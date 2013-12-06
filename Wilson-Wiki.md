@@ -22,6 +22,7 @@
 
 ###循環執行function()
 * [[setInterval()]]
+* [[setInterval & setTimeout差別]]
 
 ###new Date()
 * [[世界標準時間UTC]]
