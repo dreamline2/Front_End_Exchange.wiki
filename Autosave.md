@@ -19,7 +19,7 @@ Step4.`ctrl+c`可結束Autosave server。
 ###Strengths:
 1.如果是已純css和js做開發可以節省開發時間
 ###Weaknesses:
-1.目前開發方式不是直接用純css和js，而是有經過編譯器轉成css和js，開發上有不便，實用性還得再擴增。
+1.目前開發方式不是直接用純css和js(ex: sass, scss or 其他方式)，而是有經過編譯器轉成css和js，開發上有不便，實用性還得再擴增。
 
 #參考資料
 * [官方連結_github](https://github.com/NV/chrome-devtools-autosave-server/blob/master/README.mdown)
