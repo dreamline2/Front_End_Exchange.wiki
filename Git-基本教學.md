@@ -95,6 +95,7 @@ http://gogojimmy.net/2012/01/17/how-to-use-git-1-git-basic/
 
 Git knowhow
 ---
+### submodule pull
 如果有開branch並切換到此branch就會岔開與主幹分離，
 所以這時下pull會只拉此remote branch下來，
 也就是說pull是平行化的拉自己遠端的東西下來，
@@ -103,6 +104,17 @@ Git knowhow
 所以當有專案有維護git submodule時，
 切換branch都需要git submodule update， 
 一旦submodule有更動每個都要手動在拉一次。
+
+### pull 時會自動 merge
+pull時如果已有人更動同部分檔案，則pull之後會自動幫你merge，
+看有沒有衝突，有衝突會出現conflict，
+若無衝突會進入vim模式要你寫此次auto merge的訊息，
+想要結束的話直接輸入`:wq`
+
+### branch push remote 
+master `git push` 沒有將branch push remote
+是不是要在branch下指令`git push`才會上傳local branch?
+待佐證 
 
 參考資料
 ---
