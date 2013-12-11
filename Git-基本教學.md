@@ -14,6 +14,8 @@ git pull：從 Remote 端拉下檔案，但會依照你最後一次 Commit 的�
 
 git push：從 Local 端發布檔案到 Remote 端的 Master。
 
+git push origin `branchName`: local branch push remote。
+
 git status：看目前 Local repository 的狀態，哪些是修改過的，哪些是新加入的檔案等等。
 
 git checkout：換到別的分支。
