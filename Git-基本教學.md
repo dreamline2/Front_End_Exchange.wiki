@@ -16,6 +16,12 @@ git push：從 Local 端發布檔案到 Remote 端的 Master。
 
 git push origin `branchName`: local branch push remote。
 
+git branch -d `branchName`: 刪除 branc，若沒有merge會提醒你。
+
+git branch -D `branchName`: 直接刪除 branch，不管你有沒有merge。
+
+git checkout -b `branchName`:新增一個branch，並直接切換到此branch。
+
 git status：看目前 Local repository 的狀態，哪些是修改過的，哪些是新加入的檔案等等。
 
 git checkout：換到別的分支。
