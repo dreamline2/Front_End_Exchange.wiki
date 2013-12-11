@@ -12,5 +12,3 @@
 * [[Terry Wiki]]
 * [[Shizu Wiki]]
 * [[Brian Wiki]]
-
-* [[Wiki]]
