@@ -38,11 +38,11 @@ arr.splice(2,1);  // 回傳[undefined] ,他會回傳 陣列被選到的值.
 // splice方法 的第一個參數是陣列元素位置, 第二個是你要從這個元素的位置當做起點, 刪除幾個元素
 // arr.splice(2,1) 意思就是, 我要從arr[2]當做起點, 往後面刪除 -> "1個元素" (這邊就是陣列內的元素 "undefined" )
 
-console.log(arr);  //[0,1,3,4,5]
+console.log(arr);  // [0,1,3,4,5]
 
 // 還有另外一種用法就是在第二個參數之後加入的值, arr會視為: 你要加入的元素
 // 很抽象吧!! 讓我們看看code 就知道他在做什麼了!!
-console.log(arr);  //[0,1,3,4,5]
+console.log(arr);  // [0,1,3,4,5]
 arr.splice(2,1, 2,3);
-console.log(arr)  //猜猜這時候array裡面有些什麼呢!?
+console.log(arr)  // 猜猜這時候array裡面有些什麼元素呢!?
 ```
