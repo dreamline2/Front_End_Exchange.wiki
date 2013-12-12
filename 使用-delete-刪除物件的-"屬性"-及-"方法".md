@@ -22,7 +22,7 @@
 **使用在"Array"上**
 
 > 
-  你可以直接對array做delete的動作, 或者用array原型的方法
+  你也可以直接對array 做delete 的動作, 或者用array 原型的方法
 
 ```
 var arr = [0,1,2,3,4,5];
