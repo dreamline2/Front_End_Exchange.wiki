@@ -4,8 +4,8 @@
 #Html
 * [[div vs ul li]]
 
-#css
-* [[css 置中方法]]
+#CSS
+* [[置中方法]]
 
 #Javascript
 ###Number
