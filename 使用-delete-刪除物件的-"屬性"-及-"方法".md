@@ -36,7 +36,7 @@ arr.length;        // 6
 arr.splice(2,1);  // 回傳[undefined] ,他會回傳 陣列被選到的值.
  
 // splice方法 的第一個參數是陣列元素位置, 第二個是你要從這個元素的位置當做起點, 刪除幾個元素
-// arr.splice(2,1) 意思就是, 我要從arr[2] 刪除 1個元素 (這邊就是陣列內的元素 "undefined" )
+// arr.splice(2,1) 意思就是, 我要從arr[2]當做起點, 往後面刪除 -> "1個元素" (這邊就是陣列內的元素 "undefined" )
 
 console.log(arr);  //[0,1,3,4,5]
 
