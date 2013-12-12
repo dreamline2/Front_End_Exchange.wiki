@@ -30,8 +30,8 @@ var arr = [0,1,2,3,4,5];
 delete arr[2];
 console.log(arr);  // [0,1,undefined,3,4,5];
 arr.length;        // 6
-// 你會發現, arr[2] 雖然被移除了, 但是長度依然沒有減少, 而原來arr[2]的值, 會變成undefined,
-// 這時候, 就要用陣列原型的方法(splice)了
+// 你會發現, 使用delete arr[2], 元素雖然被移除了, 但是長度依然沒有減少, 
+// 而原來arr[2]的值, 會變成undefined, 這時候, 就要用陣列原型的方法(splice)了
 
 arr.splice(2,1);  // 回傳[undefined] ,他會回傳 陣列被選到的值.
  
