@@ -124,6 +124,10 @@ master `git push` 沒有將branch push remote
 是不是要在branch下指令`git push`才會上傳local branch?
 待佐證 
 
+### submodule update 
+`You need to run this command from the toplevel of the working tree.`
+你需要下這個指令在根目錄
+
 參考資料
 ---
 * http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_tw/index.html
