@@ -26,11 +26,11 @@
 * [[建立匿名函式]]
 
 ###Closure
-* [[簡介]]
+* [[簡介 Closure]]
 * [[例子1]]
 
 ###Callback function
-* [[簡介]]
+* [[簡介 Callback]]
 
 ###循環執行function()
 * [[setInterval()]]
