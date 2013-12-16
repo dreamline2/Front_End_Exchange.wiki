@@ -39,6 +39,7 @@
 ###new Date()
 * [[世界標準時間UTC]]
 
+
 #Fire.app
 >
 * [[Compass sprite]]
@@ -53,6 +54,7 @@
 * [[Mouse event]]
 * [[文字與段落置中]]
 * [[跳轉頁面]]
+* [[非動態產生CSS不要用js去產]]
 
 #Devtools(開發工具)
 >
