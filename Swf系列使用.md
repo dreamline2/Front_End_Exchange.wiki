@@ -62,7 +62,6 @@ html, body { margin: 0;padding:0;background: #351100;overflow:hidden;height:100%
 
 有其它替代可行的方案嗎？目前我看到的有Flash Scaler以及SWF-Force-Size，有機會再來介紹。
 
-
 引用至
 
 [SWF FIT使用方法](http://benlibra.blogspot.tw/2010/02/swfobjectswffitflash.html)
