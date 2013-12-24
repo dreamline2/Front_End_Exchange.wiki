@@ -18,6 +18,7 @@ SWFFit說明如下：
 SWFFit的編寫同樣的規則可循：swffit.fit('Flash的id名稱',Flash顯示的最小寬度,最小高度,最大寬度,最大高度, 是否水平置中, 是否垂直置中);。
 
 參考的完整程式碼如下：
+```
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
@@ -57,6 +58,8 @@ html, body { margin: 0;padding:0;background: #351100;overflow:hidden;height:100%
 </div>
 </body>
 </html>
+
+```
 
 不過在我測試的時候，發現SWFFit 2.3.3在Mac(Leopard 10.5.8)的FireFox(version 3.6)下可能會出現一個奇特的情形(bug?!)：在全螢幕Flash的畫面中做任何的互動動作(例如隨便在畫面中點一下)，垂直和水平的視窗捲軸竟然同時出現了(而且還是撐到最大的那種@@)！但在PC上面卻沒有這個問題！可惜目前我還找不到解決的方法(知道的人麻煩提供一下吧！大感謝！)…但SWFFit 2.4 beta似乎沒這個問題！
 
