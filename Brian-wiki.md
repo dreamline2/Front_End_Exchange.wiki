@@ -4,4 +4,4 @@
 
 * [[好用JQUERY套件]]
 
-* [[css-reset]]
+* [[CSS-RESET]]
