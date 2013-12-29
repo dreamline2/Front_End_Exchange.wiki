@@ -46,6 +46,12 @@ git submodule init：每次 clone 下來之後，需要執行一次。
 
 git submodule update：init 之後要重新 update。 
 
+git add -A stages All
+
+git add . stages new and modified, without deleted
+
+git add -u stages modified and deleted, without new
+
 ## Status
 Git 有三種表示檔案狀態：已提交(committed)、已修改(modified)及已暫存(staged)。
 
