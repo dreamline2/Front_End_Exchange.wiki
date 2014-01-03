@@ -60,6 +60,7 @@
 * [[快速選取jquery vs js]]
 * [[將網址後面參數全部取出來]]
 * [[Set a default parameter value or optional parameter]]
+* [[取商數跟餘數]]
 
 #Devtools(開發工具)
 >
