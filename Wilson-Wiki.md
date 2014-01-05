@@ -71,3 +71,7 @@
 >
 * [[video 垂直置中]]
 * [[數字每三位數要加逗號，小數點之後不加]]
+
+# tech
+>
+* [[http://glifo.uiparade.com/]]
