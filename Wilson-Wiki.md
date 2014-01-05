@@ -74,4 +74,4 @@
 
 #Technique
 >
-* [[http://glifo.uiparade.com/]]
+* [[glifo.uiparade]]
