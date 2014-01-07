@@ -1,0 +1,1 @@
+http://ezcshi.pixnet.net/blog/post/36527574-ie6%E3%80%817-css%E7%9A%84overflow%3Ahidden%E5%A4%B1%E6%95%88%E8%A7%A3%E6%B1%BA%E6%96%B9%E5%BC%8F
