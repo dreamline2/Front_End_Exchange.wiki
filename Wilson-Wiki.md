@@ -76,3 +76,6 @@
 #Technique
 >
 * [[glifo.uiparade]]
+
+# hack 
+* [[ie67 overflow:hidden 失效]]
