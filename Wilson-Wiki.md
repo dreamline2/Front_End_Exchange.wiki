@@ -78,4 +78,9 @@
 * [[glifo.uiparade]]
 
 # hack 
+>
 * [[ie67 overflow:hidden 失效]]
+
+# magic
+>
+* [[使用css3會有事件冒泡的情形]]
