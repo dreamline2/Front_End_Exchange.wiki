@@ -39,6 +39,8 @@
 ###new Date()
 * [[世界標準時間UTC]]
 
+###合併參數
+* [[apply&&call]]
 
 #Fire.app
 >
