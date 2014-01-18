@@ -82,6 +82,7 @@
 # hack 
 >
 * [[ie67 overflow:hidden 失效]]
+* [[字大小要小於12px做法]]
 
 # magic
 >
