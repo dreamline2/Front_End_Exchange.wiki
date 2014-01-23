@@ -32,9 +32,6 @@
 ###Callback function
 * [[簡介 Callback]]
 
-### Date
-* [[指定時間與現在時間]]
-
 ###循環執行function()
 * [[setInterval()]]
 * [[setInterval & setTimeout差別]]
@@ -42,6 +39,7 @@
 
 ###new Date()
 * [[世界標準時間UTC]]
+* [[指定時間與現在時間]]
 
 ###合併參數
 * [[apply&&call]]
