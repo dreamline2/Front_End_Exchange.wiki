@@ -32,6 +32,9 @@
 ###Callback function
 * [[簡介 Callback]]
 
+### Date
+* [[指定時間與現在時間]]
+
 ###循環執行function()
 * [[setInterval()]]
 * [[setInterval & setTimeout差別]]
