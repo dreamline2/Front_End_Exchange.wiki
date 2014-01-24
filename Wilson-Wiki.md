@@ -25,6 +25,9 @@
 ###Function
 * [[建立匿名函式]]
 
+###instance
+* [[實體化的重要性]]
+
 ###Closure
 * [[簡介 Closure]]
 * [[例子1]]
