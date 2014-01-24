@@ -27,6 +27,7 @@
 
 ###instance
 * [[實體化的重要性]]
+* [[建構式裏面有無return的差別]]
 
 ###Closure
 * [[簡介 Closure]]
