@@ -18,4 +18,5 @@ a,img{
 ```
 input,textarea{outline:none} /*消除chrome黃色框*/
 textarea{resize:none} /*不要縮放*/
+
 ```
