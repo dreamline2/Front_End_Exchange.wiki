@@ -93,3 +93,9 @@
 # magic
 >
 * [[使用css3會有事件冒泡的情形]]
+
+# 破解右鍵
+>
+* [[oncontextmenu]]
+* [[ondragstart]]
+* [[onselectstart]]
