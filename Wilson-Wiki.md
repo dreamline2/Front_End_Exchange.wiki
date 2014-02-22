@@ -57,6 +57,9 @@
 * [[表單取得輸入資料的方法]]
 * [[scss and or]]
 
+# REGULAR EXPRESSION
+> *[[清除不必要字元]]
+
 #Knowhow 
 >
 * [[jquery select & checkbox $ radio]]
