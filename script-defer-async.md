@@ -1,0 +1,1 @@
+http://peter.sh/experiments/asynchronous-and-deferred-javascript-execution-explained/
