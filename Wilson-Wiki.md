@@ -70,6 +70,7 @@
 * [[將網址後面參數全部取出來]]
 * [[Set a default parameter value or optional parameter]]
 * [[取商數跟餘數]]
+* [[script defer async]]
 
 #Devtools(開發工具)
 >
