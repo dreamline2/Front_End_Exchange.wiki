@@ -137,3 +137,4 @@ master `git push` 沒有將branch push remote
 參考資料
 ---
 * http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_tw/index.html
+* http://www.cna.ccu.edu.tw/wp-content/uploads/2013/04/git_reference.pdf
