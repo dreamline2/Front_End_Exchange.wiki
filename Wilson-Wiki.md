@@ -106,3 +106,7 @@
 # 軟體開發
 >
 * [[semver]]
+
+
+# Flash 
+* [swfobject.js](http://fanchie.blogspot.tw/2008/04/swfobject-swfobject-20-flash.html)
