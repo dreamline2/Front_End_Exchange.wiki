@@ -73,6 +73,8 @@
 * [[取商數跟餘數]]
 * [[script defer async]]
 * [[事件冒泡]]
+* [[字型大小小於12px]]
+
 #Devtools(開發工具)
 >
 * [[autosave]]
