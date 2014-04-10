@@ -72,7 +72,7 @@
 * [[Set a default parameter value or optional parameter]]
 * [[取商數跟餘數]]
 * [[script defer async]]
-
+* [[事件冒泡]]
 #Devtools(開發工具)
 >
 * [[autosave]]
