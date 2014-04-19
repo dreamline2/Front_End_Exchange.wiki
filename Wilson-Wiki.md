@@ -112,3 +112,6 @@
 
 # Flash 
 * [swfobject.js](http://fanchie.blogspot.tw/2008/04/swfobject-swfobject-20-flash.html)
+
+# window object
+* [Navigator.userAgent](http://blog.zack.tw/blog/2013/06/02/why-user-agent-string-always-mozilla/)
