@@ -134,6 +134,9 @@ master `git push` 沒有將branch push remote
 `You need to run this command from the toplevel of the working tree.`
 你需要下這個指令在根目錄
 
+### 如何將 git 上傳到 github
+cmd `git remote add origin git@github.com:account_name/repo_name.git`
+
 參考資料
 ---
 * http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_tw/index.html
