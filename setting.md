@@ -1,0 +1,1 @@
+`npm install grunt-contrib-uglify grunt-contrib-compass grunt-contrib-jshint grunt-contrib-jade grunt-livescript --save-dev`
