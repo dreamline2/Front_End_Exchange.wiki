@@ -115,3 +115,6 @@
 
 # window object
 * [Navigator.userAgent](http://blog.zack.tw/blog/2013/06/02/why-user-agent-string-always-mozilla/)
+
+# grunt
+* [[setting]]
