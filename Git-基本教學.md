@@ -137,6 +137,10 @@ master `git push` 沒有將branch push remote
 ### 如何將 git 上傳到 github
 cmd 下指令 git remote add origin git@github.com: `account_name` / `repo_name.git`
 
+### 如何更改新的 remote url
+git remote set-url origin git@github.com:dreamline2/jQuery-tinyMap
+http://gitref.org/remotes/
+
 http://coding.memory-forest.com/%E5%A6%82%E4%BD%95%E7%94%A8git-%E5%B0%87%E5%8E%9F%E5%A7%8B%E7%A2%BC%E4%B8%8A%E5%82%B3%E8%87%B3-github.html
 
 參考資料
