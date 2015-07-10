@@ -64,7 +64,7 @@ dependencies: {
 
 如果你不想下載專案正在`開發中`所使用的 tasks 記得加個 flag `--producation`,
 
-`command line` 執行 'npm install --producation'
+`command line` 執行 `npm install --producation`
 
 `devDependencies` 所指定的tasks 就不會被安裝到你的node.js project 的根目錄裡面。
 
