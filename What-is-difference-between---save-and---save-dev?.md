@@ -56,17 +56,17 @@ dependencies: {
 
 但是這兩者的用途差別在於
 
-`devDependencies` 這個主要是拿來放 在開發中所使用的 tasks, 
+`devDependencies` 這個主要是拿來放 還在`開發中` 所使用的 tasks, 
 
 但是因為如果只跑 `npm install` 的話 
 
 `dependencies` 跟 `devDependencies` 所包含的tasks 都會被下載到你的project 跟目錄裡面
 
-如果你不想下載專案正在開發中的測試tasks 記得加個 flag `--producation`,
+如果你不想下載專案正在`開發中`所使用的 tasks 記得加個 flag `--producation`,
 
 `command line` 執行 'npm install --producation'
 
-'devDependencies' 所指定的tasks 就不會被安裝到你的node.js project 的根目錄裡面。
+`devDependencies` 所指定的tasks 就不會被安裝到你的node.js project 的根目錄裡面。
 
 
 ## Reference doc
