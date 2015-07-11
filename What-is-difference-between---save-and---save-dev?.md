@@ -1,4 +1,5 @@
 ### package.json
+>
 - `package.json` 通常位於一個 Node.js project 的根目錄下，
 - `package.json` 檔案裡面通常載名了你當前的project 所需要的各種數據,
 - 你可以給當前的project 一個名稱 (name),
@@ -27,9 +28,11 @@
 
 ##Questions:
 
-- What is `dependencies`?
+####- What is `dependencies`?
 
-當你執行 `npm install [package_name] --save`, `npm` 會自動幫你的 `package.json` 新增一個 key 叫做 `dependencies`,
+當你執行 `npm install [package_name] --save`, 
+
+`npm` 會自動幫你的 `package.json` 新增一個 key 叫做 `dependencies`,
 
 並加入你剛才所輸入的 `[package_name]`, 它就會變成:
 
@@ -46,7 +49,7 @@ dependencies: {
 只要下載 `package.json`, 以及跑 `npm install` 即可安裝好專案需要的 tasks, 並開始進行專案
 
 
-- What is `devDependencies`? And what is difference between `dependencies` and `devDependencies`?
+####- What is `devDependencies`? And what is difference between `dependencies` and `devDependencies`?
 
 `dependencies` is from `npm install [package_name] --save`
 
@@ -72,9 +75,10 @@ dependencies: {
 ## Reference doc
 
 ### npmjs.com 文件
+>
 - [Install a package](https://docs.npmjs.com/cli/install)
 
 ### stackoverflow 參考:
-
+> 
 - [What does -save-dev mean in npm install ...](http://stackoverflow.com/questions/19223051/grunt-js-what-does-save-dev-mean-in-npm-install-grunt-save-dev/19223182#19223182)
 - [What's the difference between dependencies, devDependencies ...](http://stackoverflow.com/questions/18875674/whats-the-difference-between-dependencies-devdependencies-and-peerdependencies)
