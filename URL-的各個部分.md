@@ -61,4 +61,4 @@ http://localhost:3000/about?test=1#history
 
 通常出現在單頁應用程式(SPA) 或著是重度使用 `AJAX` 的應用程式, 利用 `Fragment` 來控制應用程式做一些效果
 
-`Fragment` 最初的唯一目的是錨點 `(anchor)`, 例如 (<a id="#terry">) 來讓瀏覽器顯示特定的部分
+`Fragment` 最初的唯一目的是錨點 `(anchor)`, 例如 ```(<a id="#terry">)``` 來讓瀏覽器顯示特定的部分
